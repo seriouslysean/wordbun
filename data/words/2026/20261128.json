@@ -1,0 +1,45 @@
+{
+    "word": "gems",
+    "date": "20261128",
+    "adapter": "merriam-webster",
+    "preserveCase": false,
+    "data": [
+        {
+            "id": "gem",
+            "partOfSpeech": "noun",
+            "text": "jewel",
+            "attributionText": "from Merriam-Webster's Collegiate Dictionary",
+            "sourceDictionary": "collegiate",
+            "sourceUrl": "https://www.merriam-webster.com/dictionary/gems"
+        },
+        {
+            "id": "gem",
+            "partOfSpeech": "noun",
+            "text": "a precious or sometimes semiprecious stone cut and polished for ornament",
+            "attributionText": "from Merriam-Webster's Collegiate Dictionary",
+            "sourceDictionary": "collegiate",
+            "sourceUrl": "https://www.merriam-webster.com/dictionary/gems"
+        },
+        {
+            "id": "gem",
+            "partOfSpeech": "noun",
+            "text": "something prized especially for great beauty or perfection",
+            "attributionText": "from Merriam-Webster's Collegiate Dictionary",
+            "sourceDictionary": "collegiate",
+            "sourceUrl": "https://www.merriam-webster.com/dictionary/gems"
+        },
+        {
+            "id": "gem",
+            "partOfSpeech": "verb",
+            "text": "to adorn with or as if with gems",
+            "attributionText": "from Merriam-Webster's Collegiate Dictionary",
+            "sourceDictionary": "collegiate",
+            "sourceUrl": "https://www.merriam-webster.com/dictionary/gems"
+        }
+    ],
+    "enrichment": {
+        "pronunciation": "ˈjem",
+        "audio": "https://media.merriam-webster.com/audio/prons/en/us/mp3/g/gem00001.mp3",
+        "etymology": "Middle English gemme, from Anglo-French, from Latin gemma bud, gem"
+    }
+}
