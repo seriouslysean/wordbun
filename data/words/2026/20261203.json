@@ -1,0 +1,64 @@
+{
+    "word": "lollipop",
+    "date": "20261203",
+    "adapter": "merriam-webster",
+    "preserveCase": false,
+    "data": [
+        {
+            "id": "lollipop",
+            "partOfSpeech": "noun",
+            "text": "a piece of hard candy on the end of a stick",
+            "attributionText": "from Merriam-Webster's Collegiate Dictionary",
+            "sourceDictionary": "collegiate",
+            "sourceUrl": "https://www.merriam-webster.com/dictionary/lollipop",
+            "examples": [
+                "a chicken lollipop",
+                "cake lollipops",
+                "Darlington inventor Andrew Turner created a prototype for an illuminated lollipop for school crossing patrols."
+            ]
+        },
+        {
+            "id": "lollipop",
+            "partOfSpeech": "noun",
+            "text": "a piece of food served on the end of a stick",
+            "attributionText": "from Merriam-Webster's Collegiate Dictionary",
+            "sourceDictionary": "collegiate",
+            "sourceUrl": "https://www.merriam-webster.com/dictionary/lollipop",
+            "examples": [
+                "a chicken lollipop",
+                "cake lollipops",
+                "Darlington inventor Andrew Turner created a prototype for an illuminated lollipop for school crossing patrols."
+            ]
+        },
+        {
+            "id": "lollipop",
+            "partOfSpeech": "noun",
+            "text": "a round stop sign on a pole used to stop traffic (as at a school crossing)",
+            "attributionText": "from Merriam-Webster's Collegiate Dictionary",
+            "sourceDictionary": "collegiate",
+            "sourceUrl": "https://www.merriam-webster.com/dictionary/lollipop",
+            "examples": [
+                "a chicken lollipop",
+                "cake lollipops",
+                "Darlington inventor Andrew Turner created a prototype for an illuminated lollipop for school crossing patrols."
+            ]
+        }
+    ],
+    "enrichment": {
+        "pronunciation": "ˈlä-lē-ˌpäp",
+        "audio": "https://media.merriam-webster.com/audio/prons/en/us/mp3/l/lollip01.mp3",
+        "etymology": "perhaps from English dialect lolly tongue + pop",
+        "synonyms": [
+            "ice lolly",
+            "lolly",
+            "popsicle",
+            "sucker",
+            "all-day sucker"
+        ],
+        "related": [
+            "frozen dessert",
+            "candy",
+            "confect"
+        ]
+    }
+}
