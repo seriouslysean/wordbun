@@ -1,0 +1,51 @@
+{
+    "word": "vampire",
+    "date": "20261216",
+    "adapter": "merriam-webster",
+    "preserveCase": false,
+    "data": [
+        {
+            "id": "vampire",
+            "partOfSpeech": "noun",
+            "text": "the reanimated body of a dead person believed to come from the grave at night and suck the blood of persons asleep",
+            "attributionText": "from Merriam-Webster's Collegiate Dictionary",
+            "sourceDictionary": "collegiate",
+            "sourceUrl": "https://www.merriam-webster.com/dictionary/vampire"
+        },
+        {
+            "id": "vampire",
+            "partOfSpeech": "noun",
+            "text": "one who lives by preying on others",
+            "attributionText": "from Merriam-Webster's Collegiate Dictionary",
+            "sourceDictionary": "collegiate",
+            "sourceUrl": "https://www.merriam-webster.com/dictionary/vampire"
+        },
+        {
+            "id": "vampire",
+            "partOfSpeech": "noun",
+            "text": "a woman who exploits and ruins her lover",
+            "attributionText": "from Merriam-Webster's Collegiate Dictionary",
+            "sourceDictionary": "collegiate",
+            "sourceUrl": "https://www.merriam-webster.com/dictionary/vampire"
+        },
+        {
+            "id": "vampire bat",
+            "partOfSpeech": "noun",
+            "text": "any of several bats (Desmodus rotundus, Diaemus youngi, and Diphylla ecaudata of the subfamily Desmodontinae of the family Phyllostomidae) of Mexico and Central and South America that feed on the blood of birds and mammals and especially domestic animals and that are sometimes vectors of disease and especially of rabies; also: any of several other bats (as of the families Megadermatidae and Phyllostomidae) that do not feed on blood but are sometimes reputed to do so",
+            "attributionText": "from Merriam-Webster's Collegiate Dictionary",
+            "sourceDictionary": "collegiate",
+            "sourceUrl": "https://www.merriam-webster.com/dictionary/vampire"
+        }
+    ],
+    "enrichment": {
+        "pronunciation": "ˈvam-ˌpī(-ə)r",
+        "audio": "https://media.merriam-webster.com/audio/prons/en/us/mp3/v/vampir01.mp3",
+        "etymology": "borrowed from French, borrowed from German Vampir, borrowed from Serbian vampir",
+        "synonyms": [
+            "lamia"
+        ],
+        "related": [
+            "evil spirit"
+        ]
+    }
+}
